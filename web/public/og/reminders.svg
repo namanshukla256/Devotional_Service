@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f8f1de"/>
+  <circle cx="980" cy="140" r="160" fill="#f38a2e" opacity="0.18"/>
+  <rect x="70" y="70" width="1060" height="490" rx="42" fill="#ffffff"/>
+  <text x="120" y="190" fill="#a54b30" font-size="26" letter-spacing="8">REMINDER MANAGEMENT</text>
+  <text x="120" y="300" fill="#5f1d14" font-size="86" font-family="serif">Morning reminder settings</text>
+  <text x="120" y="390" fill="#5f1d14" font-size="42">City • Language • WhatsApp destination</text>
+  <text x="980" y="390" fill="#5f1d14" font-size="180" text-anchor="middle">🔔</text>
+</svg>

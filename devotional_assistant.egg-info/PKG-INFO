@@ -1,0 +1,75 @@
+Metadata-Version: 2.4
+Name: devotional-assistant
+Version: 0.1.0
+Summary: India-first devotional assistant backend
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi<1.0,>=0.115
+Requires-Dist: pydantic-settings<3.0,>=2.5
+Requires-Dist: uvicorn<1.0,>=0.30
+Provides-Extra: dev
+Requires-Dist: httpx<1.0,>=0.28; extra == "dev"
+Requires-Dist: pytest<10.0,>=9.0; extra == "dev"
+
+# Devotional Assistant
+
+This folder contains the implementation planning pack for an India-first devotional assistant delivered through WhatsApp and phone.
+
+## Product Direction
+
+- Positioning: devotional information plus AI guru, not a generic assistant
+- Launch channels: WhatsApp and phone
+- Channel architecture: hybrid AWS
+- WhatsApp: primary launch surface for rich usage and multilingual text
+- Phone: structured voice self-service through Amazon Connect
+- Guardrails: scripture-grounded, conservative, citation-first
+
+## V1 Scope
+
+- Know today's panchang for a city
+- Ask about festivals, vrat, tithi, nakshatra, and devotional basics
+- Talk to AI guru with grounded answers
+- Subscribe to daily devotional reminders
+- Support Hindi, English, and Gujarati
+- Gujarati on WhatsApp text only in v1; voice (phone) supports Hindi and English
+
+## Out Of Scope For V1
+
+- Personalized astrology, kundli, and muhurta consultation
+- Bhajan catalog or streaming as a primary feature
+- Donations, bookings, temple commerce, or live pundit escalation
+- Open-ended therapy or life advice
+
+## Folder Structure
+
+- `plan/00-index.md`: master execution overview
+- `plan/01-features-and-user-journeys.md`: product behavior, entry points, and flows
+- `plan/02-backend-implementation.md`: service decomposition, queues, storage, and backend tasks
+- `plan/03-frontend-and-channel-experience.md`: user experience across WhatsApp, phone, and admin tools
+- `plan/04-aws-infrastructure.md`: AWS architecture, networking, IAM, deployment, and channel setup
+- `plan/05-ai-guru-knowledge-and-guardrails.md`: retrieval, content curation, prompting, and refusal policy
+- `plan/06-data-model-and-api-contracts.md`: entities, internal APIs, and event contracts
+- `plan/07-operations-security-and-observability.md`: runbooks, monitoring, incident handling, and compliance
+- `plan/08-testing-rollout-and-launch.md`: QA plan, acceptance criteria, rollout phases, and launch checklist
+- `plan/09-program-todos.md`: consolidated delivery tracker
+
+## Key Decisions
+
+- Minimal cost MVP — Supabase free tier, free LLM models, AWS free credits for channels
+- Amazon Connect for phone (free credits), AWS End User Messaging Social for WhatsApp
+- Free LLMs via OpenRouter/HuggingFace; LangChain/LangGraph for orchestration
+- Keep devotional business logic in a shared Python backend, not inside channel products
+- Panchang provider abstraction — start hosted, swap later
+- Bhajan delivery is phase 2 to avoid media-rights and ops complexity in v1
+
+## Suggested Reading Order
+
+1. `plan/00-index.md`
+2. `plan/01-features-and-user-journeys.md`
+3. `plan/02-backend-implementation.md`
+4. `plan/04-aws-infrastructure.md`
+5. `plan/05-ai-guru-knowledge-and-guardrails.md`
+6. `plan/06-data-model-and-api-contracts.md`
+7. `plan/07-operations-security-and-observability.md`
+8. `plan/08-testing-rollout-and-launch.md`
+9. `plan/09-program-todos.md`

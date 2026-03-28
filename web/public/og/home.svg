@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f8f1de"/>
+  <circle cx="980" cy="80" r="220" fill="#f38a2e" opacity="0.18"/>
+  <circle cx="180" cy="560" r="200" fill="#c49a2c" opacity="0.16"/>
+  <rect x="70" y="70" width="1060" height="490" rx="42" fill="#ffffff" opacity="0.88"/>
+  <text x="120" y="190" fill="#a54b30" font-size="26" letter-spacing="8">DEVOTIONAL ASSISTANT</text>
+  <text x="120" y="300" fill="#5f1d14" font-size="86" font-family="serif">Panchang, Guru Q&amp;A,</text>
+  <text x="120" y="390" fill="#5f1d14" font-size="86" font-family="serif">and Morning Rhythm</text>
+  <text x="120" y="470" fill="#5f1d14" font-size="34">Hindi • English • Gujarati</text>
+  <text x="980" y="370" fill="#5f1d14" font-size="200" text-anchor="middle" font-family="serif">ॐ</text>
+</svg>

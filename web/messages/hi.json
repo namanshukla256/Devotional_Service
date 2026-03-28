@@ -1,0 +1,209 @@
+{
+  "shared": {
+    "language": "भाषा"
+  },
+  "nav": {
+    "panchang": "पंचांग",
+    "guru": "गुरु से पूछो",
+    "reminders": "रिमाइंडर",
+    "login": "लॉगिन",
+    "signOut": "साइन आउट"
+  },
+  "footer": {
+    "tagline": "भारत प्रथम",
+    "description": "पंचांग, शास्त्र-आधारित गुरु उत्तर और WhatsApp रिमाइंडर के लिए एक भक्ति साथी।",
+    "builtWithCare": "भारतीय भक्तों के लिए श्रद्धा से बनाया गया",
+    "channels": "वेब • WhatsApp • फोन"
+  },
+  "landing": {
+    "hero": {
+      "eyebrow": "दैनिक साधना को सरल बनाइए",
+      "headlines": [
+        "आज का पंचांग और आधारयुक्त आध्यात्मिक मार्गदर्शन",
+        "भक्ति प्रश्न पूछिए और सन्दर्भ सहित उत्तर पढ़िए",
+        "वेब, WhatsApp और फोन पर अपनी सुबह की लय साथ रखिए"
+      ],
+      "subhead": "भारत-प्रथम devotional assistant जो पंचांग, गुरु Q&A और शांत दैनिक रिमाइंडर को हिंदी, अंग्रेज़ी और गुजराती में जोड़ता है।",
+      "primaryCta": "आज का पंचांग देखें",
+      "secondaryCta": "WhatsApp पर आज़माएँ",
+      "whatsappHref": "https://wa.me/919000000000",
+      "stats": {
+        "citiesLabel": "तैयार शहर",
+        "citiesValue": "भारत भर",
+        "languagesLabel": "भाषाएँ",
+        "languagesValue": "3",
+        "channelsLabel": "चैनल",
+        "channelsValue": "वेब + चैट + वॉइस"
+      }
+    },
+    "demo": {
+      "title": "डेमो स्ट्रिप",
+      "city": "मुंबई • आज",
+      "panchangLabel": "पंचांग कार्ड",
+      "tithi": "शुक्ल नवमी",
+      "sunriseLabel": "सूर्योदय",
+      "sunriseValue": "06:23",
+      "nakshatraLabel": "नक्षत्र",
+      "nakshatraValue": "पुष्य",
+      "guruLabel": "गुरु संवाद",
+      "question": "निष्काम कर्म का अर्थ क्या है?",
+      "answer": "पूर्ण समर्पण से कर्म कीजिए, पर फल से आसक्ति मत रखिए। उत्तर साधना को स्थिर करे, अहंकार को नहीं।",
+      "citation": "भगवद्गीता 2.47"
+    },
+    "features": {
+      "kicker": "मुख्य विशेषताएँ",
+      "title": "सामान्य productivity नहीं, रोज़ की भक्ति के लिए बनाया गया",
+      "items": [
+        {
+          "title": "आज का पंचांग",
+          "description": "किसी भी समर्थित भारतीय शहर के लिए तिथि, नक्षत्र, सूर्योदय, सूर्यास्त और पर्व संकेत देखें।"
+        },
+        {
+          "title": "AI गुरु Q&A",
+          "description": "आधारयुक्त प्रश्न पूछें और अपारदर्शी उत्तरों की जगह citation cards देखें।"
+        },
+        {
+          "title": "दैनिक रिमाइंडर",
+          "description": "अपनी सुबह की devotional rhythm के लिए WhatsApp digest विंडो तय करें।"
+        },
+        {
+          "title": "तीन भाषाएँ",
+          "description": "अंग्रेज़ी, हिंदी और गुजराती के बीच स्वतंत्र रूप से स्विच करें।"
+        }
+      ]
+    },
+    "steps": {
+      "kicker": "कैसे काम करता है",
+      "title": "अपने शहर से शुरू करें, फिर साधना में आगे बढ़ें",
+      "stepLabel": "चरण",
+      "items": [
+        {
+          "title": "शहर और भाषा चुनें",
+          "description": "पंचांग कार्ड स्थानीयकृत है, और गुरु तथा रिमाइंडर प्रवाह आपकी चुनी भाषा अपनाते हैं।"
+        },
+        {
+          "title": "आज का devotional context देखें",
+          "description": "पहले पंचांग कार्ड खोलें, फिर प्रश्न या रिमाइंडर सेटअप जारी रखें।"
+        },
+        {
+          "title": "लय बनाए रखें",
+          "description": "सुबह की भक्ति विंडो स्थिर रखने के लिए WhatsApp रिमाइंडर का उपयोग करें।"
+        }
+      ]
+    },
+    "whatsapp": {
+      "kicker": "WhatsApp पहुँच",
+      "title": "अपने दिन के अनुसार surface चुनें",
+      "description": "वेब ऐप पढ़ने और सेटअप के लिए उपयोगी है। रिमाइंडर और त्वरित दैनिक उपयोग के लिए WhatsApp प्रमुख surface बना रहता है।",
+      "qrLabel": "स्कैन करें",
+      "phoneLabel": "WhatsApp लाइन",
+      "phoneValue": "+91 90000 00000",
+      "phoneDescription": "असिस्टेंट को chat में खोलें या browsing, asking और reminder settings के लिए वेब का उपयोग जारी रखें।",
+      "primaryCta": "WhatsApp खोलें",
+      "secondaryCta": "गुरु चैट खोलें"
+    },
+    "faq": {
+      "kicker": "सामान्य प्रश्न",
+      "title": "अक्सर पूछे जाने वाले प्रश्न",
+      "items": [
+        {
+          "question": "पंचांग कार्ड में क्या शामिल है?",
+          "answer": "चुने गए शहर के लिए तिथि, नक्षत्र, योग, करण, सूर्योदय, सूर्यास्त और पर्व संकेत शामिल होते हैं।"
+        },
+        {
+          "question": "क्या गुरु उत्तर citation के साथ आते हैं?",
+          "answer": "हाँ। इंटरफ़ेस citation cards दिखाने के लिए बनाया गया है ताकि स्रोत शीर्षक, परंपरा और संदर्भ स्पष्ट रहें।"
+        },
+        {
+          "question": "क्या वेब ऐप बिना लॉगिन के उपयोग कर सकता हूँ?",
+          "answer": "हाँ, landing page और पंचांग बिना लॉगिन देख सकते हैं। गुरु चैट और reminder management के लिए phone OTP चाहिए।"
+        },
+        {
+          "question": "रिमाइंडर कैसे भेजे जाते हैं?",
+          "answer": "सेटिंग्स वेब पर प्रबंधित होती हैं, लेकिन इस v1 slice में डिलीवरी केवल WhatsApp पर होती है।"
+        },
+        {
+          "question": "कौन-सी भाषाएँ समर्थित हैं?",
+          "answer": "उपभोक्ता वेब scaffold में अंग्रेज़ी, हिंदी और गुजराती उपलब्ध हैं।"
+        },
+        {
+          "question": "क्या astrology या kundli guidance मिलती है?",
+          "answer": "नहीं। उत्पाद devotional information और grounded spiritual guidance तक सीमित है।"
+        }
+      ]
+    }
+  },
+  "panchang": {
+    "kicker": "सार्वजनिक दैनिक पंचांग",
+    "title": "आज का devotional calendar देखें",
+    "description": "शहर खोजें, तारीख चुनें और बिना लॉगिन के पंचांग कार्ड देखें।",
+    "cityLabel": "शहर",
+    "cityPlaceholder": "मुंबई, अहमदाबाद, वाराणसी खोजें…",
+    "dateLabel": "तारीख",
+    "shareHint": "चुना हुआ शहर और तारीख URL में रहते हैं, इसलिए यह पृष्ठ सीधे साझा किया जा सकता है।",
+    "subscribeCta": "रिमाइंडर प्रबंधित करें",
+    "loading": "पंचांग कार्ड लोड हो रहा है…",
+    "cardTitle": "दैनिक कार्ड",
+    "festivalsLabel": "पर्व संकेत",
+    "emptyState": "पंचांग कार्ड देखने के लिए एक शहर चुनें।"
+  },
+  "guru": {
+    "kicker": "लॉगिन के बाद गुरु चैट",
+    "title": "गुरु से पूछिए",
+    "description": "Phone OTP केवल user session पहचानने के लिए है। वेब ऐप FastAPI guru endpoint पर एक thin client बना रहता है।",
+    "intro": "अपना devotional प्रश्न पूछें और grounded उत्तर के नीचे source citations देखें।",
+    "loading": "सन्दर्भ सहित उत्तर तैयार हो रहा है…",
+    "placeholder": "अपना devotional प्रश्न लिखें…",
+    "citationPromise": "Citation-first उत्तर",
+    "send": "भेजें",
+    "sources": "स्रोत"
+  },
+  "reminders": {
+    "kicker": "रिमाइंडर प्रबंधन",
+    "title": "अपना दैनिक devotional reminder सेट करें",
+    "description": "शहर, भाषा और समय चुनें। v1 में डिलीवरी केवल WhatsApp पर रहती है।",
+    "form": {
+      "kicker": "रिमाइंडर फ़ॉर्म",
+      "title": "सुबह का reminder setup",
+      "cityLabel": "शहर",
+      "cityPlaceholder": "अपना शहर खोजें",
+      "timeLabel": "पसंदीदा समय",
+      "phoneLabel": "WhatsApp नंबर",
+      "submit": "रिमाइंडर सेव करें",
+      "submitting": "सेव हो रहा है…",
+      "languageLabel": "भाषा",
+      "note": "मौजूदा backend सुबह 05:30 से 08:30 local time के बीच delivery window लागू करता है।"
+    },
+    "active": {
+      "kicker": "वर्तमान subscription",
+      "title": "सक्रिय दैनिक reminder",
+      "loading": "सहेजा गया reminder लोड हो रहा है…",
+      "unsubscribe": "रिमाइंडर रोकें",
+      "unsubscribing": "रोका जा रहा है…",
+      "empty": "अभी कोई सक्रिय reminder सेव नहीं है। फ़ॉर्म से नया reminder बनाएँ।"
+    },
+    "delivery": {
+      "kicker": "डिलीवरी नोट",
+      "title": "रिमाइंडर WhatsApp पर जाते हैं",
+      "description": "Consumer web app settings संभालता है, जबकि backend digest को saved WhatsApp destination पर भेजता है।"
+    }
+  },
+  "auth": {
+    "loading": "सेशन जाँचा जा रहा है…",
+    "configurationTitle": "Supabase setup चाहिए",
+    "configurationDescription": "Phone OTP चलाने से पहले `web/.env.example` जैसे public Supabase URL और anon key variables जोड़ें।",
+    "redirecting": "लॉगिन पर भेजा जा रहा है…",
+    "backHome": "मुखपृष्ठ",
+    "kicker": "Phone OTP login",
+    "title": "अपने फोन नंबर से साइन इन करें",
+    "description": "Supabase SMS OTP से guru chat और reminder management खोलें। उसके बाद web profile FastAPI के माध्यम से upsert होती है।",
+    "phoneLabel": "मोबाइल नंबर",
+    "requestOtp": "OTP भेजें",
+    "requestingOtp": "OTP भेजा जा रहा है…",
+    "otpLabel": "6 अंकों का OTP",
+    "verifyOtp": "OTP सत्यापित करें",
+    "verifyingOtp": "सत्यापन हो रहा है…",
+    "changeNumber": "नंबर बदलें",
+    "genericError": "कुछ गलत हुआ। कृपया फिर से प्रयास करें।"
+  }
+}

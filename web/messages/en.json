@@ -1,0 +1,209 @@
+{
+  "shared": {
+    "language": "Language"
+  },
+  "nav": {
+    "panchang": "Panchang",
+    "guru": "Ask Guru",
+    "reminders": "Reminders",
+    "login": "Login",
+    "signOut": "Sign Out"
+  },
+  "footer": {
+    "tagline": "India First",
+    "description": "A devotional companion for panchang lookup, grounded guru answers, and WhatsApp reminders across web, phone, and chat.",
+    "builtWithCare": "Built with care for Indian devotees",
+    "channels": "Web • WhatsApp • Phone"
+  },
+  "landing": {
+    "hero": {
+      "eyebrow": "Daily practice, made lighter",
+      "headlines": [
+        "Today's Panchang and grounded spiritual guidance",
+        "Ask devotional questions and read citation-backed answers",
+        "Carry your morning rhythm across web, WhatsApp, and phone"
+      ],
+      "subhead": "An India-first devotional assistant for panchang, guru Q&A, and quiet daily reminders in English, Hindi, and Gujarati.",
+      "primaryCta": "View Today's Panchang",
+      "secondaryCta": "Try on WhatsApp",
+      "whatsappHref": "https://wa.me/919000000000",
+      "stats": {
+        "citiesLabel": "Cities Ready",
+        "citiesValue": "India-wide",
+        "languagesLabel": "Languages",
+        "languagesValue": "3",
+        "channelsLabel": "Channels",
+        "channelsValue": "Web + Chat + Voice"
+      }
+    },
+    "demo": {
+      "title": "Live demo strip",
+      "city": "Mumbai • Today",
+      "panchangLabel": "Panchang card",
+      "tithi": "Shukla Navami",
+      "sunriseLabel": "Sunrise",
+      "sunriseValue": "06:23",
+      "nakshatraLabel": "Nakshatra",
+      "nakshatraValue": "Pushya",
+      "guruLabel": "Guru exchange",
+      "question": "What does nishkama karma mean?",
+      "answer": "Act fully, but do not cling to the fruit. The answer should steady practice, not inflate ego.",
+      "citation": "Bhagavad Gita 2.47"
+    },
+    "features": {
+      "kicker": "Core features",
+      "title": "Designed for everyday devotion, not generic productivity",
+      "items": [
+        {
+          "title": "Today's Panchang",
+          "description": "See tithi, nakshatra, sunrise, sunset, and festivals for any supported Indian city."
+        },
+        {
+          "title": "AI Guru Q&A",
+          "description": "Ask grounded questions and review citation cards instead of opaque answers."
+        },
+        {
+          "title": "Daily Reminders",
+          "description": "Set a WhatsApp digest window for your daily devotional rhythm."
+        },
+        {
+          "title": "Three Languages",
+          "description": "Switch freely between English, Hindi, and Gujarati on the same experience."
+        }
+      ]
+    },
+    "steps": {
+      "kicker": "How it works",
+      "title": "Start with your city, then move into practice",
+      "stepLabel": "Step",
+      "items": [
+        {
+          "title": "Choose city and language",
+          "description": "The panchang card is localized, while guru and reminder flows inherit your chosen language."
+        },
+        {
+          "title": "Check today's devotional context",
+          "description": "Open the panchang card first, then continue into questions or reminder setup."
+        },
+        {
+          "title": "Stay in rhythm",
+          "description": "Use WhatsApp reminders to keep a stable morning devotional window."
+        }
+      ]
+    },
+    "whatsapp": {
+      "kicker": "WhatsApp access",
+      "title": "Pick the surface that fits your day",
+      "description": "The web app is useful for reading and setup. WhatsApp stays the delivery surface for reminders and quick daily checks.",
+      "qrLabel": "Scan to open",
+      "phoneLabel": "WhatsApp line",
+      "phoneValue": "+91 90000 00000",
+      "phoneDescription": "Open the assistant in chat or keep using the web experience for browsing, asking, and managing reminder settings.",
+      "primaryCta": "Open WhatsApp",
+      "secondaryCta": "Open Guru Chat"
+    },
+    "faq": {
+      "kicker": "FAQ",
+      "title": "Common questions",
+      "items": [
+        {
+          "question": "What is included in the panchang card?",
+          "answer": "The card includes tithi, nakshatra, yoga, karana, sunrise, sunset, and festival markers for the selected city."
+        },
+        {
+          "question": "Are guru answers cited?",
+          "answer": "Yes. The interface is designed to show citation cards with the source title, tradition, and reference whenever an answer is grounded."
+        },
+        {
+          "question": "Can I use the web app without logging in?",
+          "answer": "You can browse the landing page and panchang without login. Guru chat and reminder management use phone OTP."
+        },
+        {
+          "question": "How are reminders delivered?",
+          "answer": "The reminder settings are managed on web, but delivery is WhatsApp-only in this v1 slice."
+        },
+        {
+          "question": "Which languages are supported?",
+          "answer": "English, Hindi, and Gujarati are available across the consumer web scaffold."
+        },
+        {
+          "question": "Is astrology or kundli guidance supported?",
+          "answer": "No. The product is scoped around devotional information and grounded spiritual guidance, not personalized astrology."
+        }
+      ]
+    }
+  },
+  "panchang": {
+    "kicker": "Public daily panchang",
+    "title": "Look up today's devotional calendar",
+    "description": "Search a city, choose a date, and review the panchang card without logging in.",
+    "cityLabel": "City",
+    "cityPlaceholder": "Search Mumbai, Ahmedabad, Varanasi…",
+    "dateLabel": "Date",
+    "shareHint": "The selected city and date stay in the URL so the page can be shared directly.",
+    "subscribeCta": "Manage Reminders",
+    "loading": "Loading the panchang card…",
+    "cardTitle": "Daily card",
+    "festivalsLabel": "Festival markers",
+    "emptyState": "Choose a city to render the panchang card."
+  },
+  "guru": {
+    "kicker": "Authenticated guru chat",
+    "title": "Ask the guru",
+    "description": "Phone OTP is used only to identify the user session. The web app remains a thin client over the FastAPI guru endpoint.",
+    "intro": "Ask a devotional question and review the source citations below each grounded answer.",
+    "loading": "Preparing a cited answer…",
+    "placeholder": "Ask your devotional question here…",
+    "citationPromise": "Citation-first answers",
+    "send": "Send",
+    "sources": "Sources"
+  },
+  "reminders": {
+    "kicker": "Reminder management",
+    "title": "Set your daily devotional reminder",
+    "description": "Choose your city, language, and preferred send time. Delivery remains WhatsApp-only for v1.",
+    "form": {
+      "kicker": "Reminder form",
+      "title": "Morning reminder settings",
+      "cityLabel": "City",
+      "cityPlaceholder": "Search your city",
+      "timeLabel": "Preferred time",
+      "phoneLabel": "WhatsApp number",
+      "submit": "Save Reminder",
+      "submitting": "Saving…",
+      "languageLabel": "Language",
+      "note": "The current backend enforces a morning delivery window between 05:30 and 08:30 local time."
+    },
+    "active": {
+      "kicker": "Current subscription",
+      "title": "Active daily reminder",
+      "loading": "Loading your saved reminder…",
+      "unsubscribe": "Pause Reminder",
+      "unsubscribing": "Pausing…",
+      "empty": "No active reminder is saved yet. Use the form to create one."
+    },
+    "delivery": {
+      "kicker": "Delivery note",
+      "title": "Reminders go to WhatsApp",
+      "description": "The consumer web app manages reminder settings, while the backend dispatches the digest to the saved WhatsApp destination."
+    }
+  },
+  "auth": {
+    "loading": "Checking your session…",
+    "configurationTitle": "Supabase setup needed",
+    "configurationDescription": "Add the public Supabase URL and anon key in `web/.env.example`-style variables before phone OTP can work.",
+    "redirecting": "Redirecting to login…",
+    "backHome": "Back home",
+    "kicker": "Phone OTP login",
+    "title": "Sign in with your phone number",
+    "description": "Use Supabase SMS OTP to unlock guru chat and reminder management. The web profile is then upserted through FastAPI.",
+    "phoneLabel": "Mobile number",
+    "requestOtp": "Send OTP",
+    "requestingOtp": "Sending OTP…",
+    "otpLabel": "6-digit OTP",
+    "verifyOtp": "Verify OTP",
+    "verifyingOtp": "Verifying…",
+    "changeNumber": "Change Number",
+    "genericError": "Something went wrong. Please try again."
+  }
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f8f1de"/>
+  <rect x="70" y="70" width="1060" height="490" rx="42" fill="#ffffff"/>
+  <rect x="120" y="180" width="420" height="170" rx="28" fill="#5f1d14"/>
+  <rect x="660" y="250" width="360" height="190" rx="28" fill="#f5ebd3" stroke="#c49a2c" stroke-width="4"/>
+  <text x="150" y="230" fill="#f8f1de" font-size="24" letter-spacing="6">ASK GURU</text>
+  <text x="150" y="290" fill="#f8f1de" font-size="40">What does karma yoga mean?</text>
+  <text x="690" y="320" fill="#5f1d14" font-size="30">Grounded answer with</text>
+  <text x="690" y="370" fill="#5f1d14" font-size="30">citation cards below</text>
+</svg>

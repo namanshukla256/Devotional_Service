@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f3ead4"/>
+  <rect x="70" y="70" width="1060" height="490" rx="42" fill="#5f1d14"/>
+  <text x="120" y="180" fill="#f8f1de" font-size="26" letter-spacing="8">PUBLIC PANCHANG</text>
+  <text x="120" y="290" fill="#f8f1de" font-size="84" font-family="serif">City search, daily card,</text>
+  <text x="120" y="380" fill="#f8f1de" font-size="84" font-family="serif">shareable URL</text>
+  <text x="120" y="470" fill="#f8f1de" font-size="34">Tithi • Nakshatra • Sunrise • Festivals</text>
+</svg>

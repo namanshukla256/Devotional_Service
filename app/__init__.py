@@ -1,0 +1,1 @@
+"""Devotional assistant application package."""
